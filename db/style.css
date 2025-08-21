@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+h3{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+
+.formulario form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 500px;
+    margin: 10px auto;
+    padding: 20px;
+    background-color: #000000;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.formulario form input{
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.formulario h1{
+    text-align: center;
+}
+
+.formulario a{
+    color: white;
+    text-decoration: none;
+    transition: 0.5s ease;
+}
+
+.formulario a:hover{
+    color: #00bfff;
+    font-weight: bold;
+}
+#div_registro{
+    display: none;
+}
+
+.formulario button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #00bfff;  
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.formulario button:hover{
+    background-color: #0080ff;
+    font-weight: bold;
+    scale: 1.01;
+}
+.boton_enviar{
+    background-color: #00bfff;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.boton_enviar:hover{
+    background-color: #0080ff;
+    font-weight: bold;
+    scale: 1.01;
+}
+
+.formulario boton{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #00bfff;  
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.formulario boton:hover{
+    background-color: #0080ff;
+    font-weight: bold;
+    scale: 1.01;
+}
+
+.formulario .combo{
+    padding: 4px;
+    border-radius: 5px;
+    border: none;
+    background-color: #00bfff;  
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.formulario .combo:hover{
+    background-color: #0080ff;
+    font-weight: bold;
+    scale: 1.0;
+}
