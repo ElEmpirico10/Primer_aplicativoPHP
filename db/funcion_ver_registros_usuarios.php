@@ -8,7 +8,7 @@ function obtenerUsuarios($conexion) {
         $programaSesion = $_SESSION["programa"];
 
         
-        $sql = "SELECT nombre, apellido, programa, formacion FROM Tb_usuarios WHERE programa = :programa AND id_rol = 1";  
+        $sql = "SELECT nombre, apellido, programa, formacion FROM Tb_usuarios WHERE programa = :programa AND id_rol = 2";  
         $stmt = $conexion->prepare($sql);
         $stmt->execute([":programa" => $programaSesion]);
 

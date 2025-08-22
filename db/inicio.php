@@ -1,3 +1,11 @@
+<?php
+
+  session_start();
+  include ("connect.php");
+
+?>
+
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -41,7 +49,7 @@
 <?php
   include ("connect.php");
 
-  $sql = $conexion->query("SELECT id_usuario,nombre, apellido, correo, programa, formacion FROM Tb_usuarios WHERE id_rol = 1");
+  $sql = $conexion->query("SELECT id_usuario,nombre, apellido, correo, programa, formacion FROM Tb_usuarios WHERE id_rol = 2");
 
   while($datos = $sql->fetch(PDO::FETCH_OBJ)){ 
 
@@ -66,7 +74,21 @@
         </tbody>
       </table>
 
-      <div class="text-center mt-4">
+     
+
+
+     
+
+        <div class="text-center mt-4">
+             <a href="ver_tareas_admin.php" class="btn btn-secondary">
+                 Ver tareas
+             </a>
+             <a href="admin_tareas.php" class="btn btn-secondary">
+                 Crear tareas
+             </a>
+        </div>
+
+         <div class="text-center mt-4">
              <a href="index.php" class="btn btn-secondary">
                  <i class="fa-solid fa-arrow-left"></i> Cerrar sesion
              </a>

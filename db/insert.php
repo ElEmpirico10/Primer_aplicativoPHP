@@ -16,8 +16,8 @@ if (isset($_POST["nombres"], $_POST["apellidos"], $_POST["user"], $_POST["contra
     $hash = hash("sha256", $contraseña);
 
     try {
-        $sql = "INSERT INTO Tb_usuarios (nombre, apellido, user, contraseña, correo, programa, formacion)
-                VALUES (:nom, :ape, :usr, :contra, :correo, :progr, :form)";
+        $sql = "INSERT INTO Tb_usuarios (nombre, apellido, user, contraseña, correo, programa, formacion, id_rol)
+                VALUES (:nom, :ape, :usr, :contra, :correo, :progr, :form, 2)";
 
         $stmt = $conexion->prepare($sql);
 
